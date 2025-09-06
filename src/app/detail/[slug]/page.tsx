@@ -7,10 +7,10 @@ interface SlugPageProps
     }
 }
 
-export default function Detail({params} : SlugPageProps){
-    return(
-        <div className="flex justify-center">
-            Detail 페이지 {params.slug}
-        </div>
-    )
+export default function Detail({ params }: any) {
+  return (
+    <div className="flex justify-center">
+      Detail 페이지 {params.slug}
+    </div>
+  );
 }
